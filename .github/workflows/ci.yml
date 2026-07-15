@@ -38,7 +38,6 @@ jobs:
         with:
           version: v2.1.6
           install-mode: goinstall
-          args: --out-format=colored-line-number
 
       - name: Test with coverage
         run: go test -coverprofile=coverage.out ./...
